@@ -1,0 +1,4 @@
+data/*.parquet
+results/*.parquet
+__pycache__/
+.pytest_cache/
